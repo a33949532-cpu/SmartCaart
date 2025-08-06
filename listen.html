@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أكواش سماعات رأس لاسلكية - أحدث الموديلات</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @font-face {
+            font-family: 'Tajawal';
+            src: url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap');
+        }
+        
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: #f8fafc;
+        }
+
+        .product-card {
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .color-option {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            cursor: pointer;
+            transition: all 0.2s;
+            border: 2px solid #e2e8f0;
+        }
+
+        .color-option:hover {
+            transform: scale(1.1);
+        }
+
+        .color-option.active {
+            border: 2px solid #3b82f6;
+            transform: scale(1.15);
+        }
+
+        .color-palette {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .model-dropdown {
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container mx-auto px-4 py-8">
+        <h1 class="text-3xl font-bold text-gray-800 mb-8 text-center">أحدث سماعات الرأس اللاسلكية</h1>
+        
+        <!-- Filters Section -->
+        <div class="bg-white p-6 rounded-xl shadow-md mb-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Brand Filter -->
+                <div>
+                    <label class="block text-gray-700 font-medium mb-2">الماركة</label>
+                    <select class="model-dropdown w-full p-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <option value="all">الكل</option>
+                        <option value="beats">Beats</option>
+                        <option value="sony">Sony</option>
+                        <option value="bose">Bose</option>
+                        <option value="jbl">JBL</option>
+                        <option value="samsung">Samsung</option>
+                    </select>
+                </div>
+                
+                <!-- Model Filter -->
+                <div>
+                    <label class="block text-gray-700 font-medium mb-2">الموديل</label>
+                    <select class="model-dropdown w-full p-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <option value="all">الكل</option>
+                        <option value="noise-cancelling">سماعات إلغاء ضوضاء</option>
+                        <option value="gaming">سماعات جيمنج</option>
+                        <option value="studio">سماعات ستوديو</option>
+                        <option value="foldable">سماعات قابلة للطي</option>
+                    </select>
+                </div>
+                
+                <!-- Price Filter -->
+                <div>
+                    <label class="block text-gray-700 font-medium mb-2">نطاق السعر</label>
+                    <select class="model-dropdown w-full p-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <option value="all">الكل</option>
+                        <option value="0-1000">حتى 1000 جنيه</option>
+                        <option value="1000-3000">1000 - 3000 جنيه</option>
+                        <option value="3000-5000">3000 - 5000 جنيه</option>
+                        <option value="5000+">أكثر من 5000 جنيه</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Products Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+            <!-- Product 1 -->
+            <div class="product-card bg-white">
+                <div class="relative">
+                    <img src="سماعه0.jpeg" alt="سماعات Beats Studio Pro سوداء" class="w-full h-48 object-cover">
+                    <span class="absolute top-2 left-2 bg-blue-500 text-white px-2 py-1 rounded-md text-sm">جديد</span>
+                </div>
+                <div class="p-4">
+                    <div class="flex justify-between items-start">
+                        <h3 class="font-bold text-lg">Beats Studio Pro</h3>
+                        <span class="text-blue-600 font-bold">4,999 ج.م</span>
+                    </div>
+                    <p class="text-gray-600 text-sm mt-1">إلغاء ضوضاء ذكي، 40 ساعة تشغيل، بلوتوث 5.3</p>
+                    
+                    <div class="mt-4">
+                        <p class="text-gray-700 font-medium mb-2">اختر اللون:</p>
+                        <div class="color-palette">
+                            <div class="color-option active" style="background-color: #1c1917;" data-color="black"></div>
+                            <div class="color-option" style="background-color: #dc2626;" data-color="red"></div>
+                            <div class="color-option" style="background-color: #7c3aed;" data-color="purple"></div>
+                        </div>
+                    </div>
+                    
+                    <button class="w-full mt-4 bg-blue-600 hover:bg-blue-700 text-white py-2 rounded-md transition">
+                        أضف إلى السلة
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Product 2 -->
+            <div class="product-card bg-white">
+                <div class="relative">
+                    <img src="سماعه9.jpeg" alt="سماعات Sony WH-1000XM5 باللون الأسود" class="w-full h-48 object-cover">
+                    <span class="absolute top-2 left-2 bg-green-500 text-white px-2 py-1 rounded-md text-sm">الأكثر مبيعاً</span>
+                </div>
+                <div class="p-4">
+                    <div class="flex justify-between items-start">
+                        <h3 class="font-bold text-lg">Sony WH-1000XM5</h3>
+                        <span class="text-blue-600 font-bold">6,999 ج.م</span>
+                    </div>
+                    <p class="text-gray-600 text-sm mt-1">إلغاء ضوضاء متطور، 30 ساعة تشغيل، Bluetooth 5.2</p>
+                    
+                    <div class="mt-4">
+                        <p class="text-gray-700 font-medium mb-2">اختر اللون:</p>
+                        <div class="color-palette">
+                            <div class="color-option active" style="background-color: #171717;" data-color="black"></div>
+                            <div class="color-option" style="background-color: #f5f5f4;" data-color="platinum"></div>
+                        </div>
+                    </div>
+                    
+                    <button class="w-full mt-4 bg-blue-600 hover:bg-blue-700 text-white py-2 rounded-md transition">
+                        أضف إلى السلة
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Product 3 -->
+            <div class="product-card bg-white">
+                <div class="relative">
+                    <img src="سماعه 8.jpeg" alt="سماعات Bose QuietComfort باللون الأسود" class="w-full h-48 object-cover">
+                    <span class="absolute top-2 left-2 bg-purple-500 text-white px-2 py-1 rounded-md text-sm">عرض خاص</span>
+                </div>
+                <div class="p-4">
+                    <div class="flex justify-between items-start">
+                        <h3 class="font-bold text-lg">Bose QuietComfort</h3>
+                        <span class="text-blue-600 font-bold">5,499 ج.م</span>
+                    </div>
+                    <p class="text-gray-600 text-sm mt-1">إلغاء ضوضاء متطور، Bluetooth 5.0، 20 ساعة تشغيل</p>
+                    
+                    <div class="mt-4">
+                        <p class="text-gray-700 font-medium mb-2">اختر اللون:</p>
+                        <div class="color-palette">
+                            <div class="color-option active" style="background-color: #7e22ce;" data-color="purple"></div>
+                            <div class="color-option" style="background-color: #1c1917;" data-color="dark-gray"></div>
+                            <div class="color-option" style="background-color: #f8fafc;" data-color="white"></div>
+                        </div>
+                    </div>
+                    
+                    <button class="w-full mt-4 bg-blue-600 hover:bg-blue-700 text-white py-2 rounded-md transition">
+                        أضف إلى السلة
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Product 4 -->
+            <div class="product-card bg-white">
+                <div class="relative">
+                    <img src="سماعه 7.jpeg" alt="سماعات Samsung Galaxy Buds Pro باللون الأبيض" class="w-full h-48 object-cover">
+                    <span class="absolute top-2 left-2 bg-red-500 text-white px-2 py-1 rounded-md text-sm">خصم 15%</span>
+                </div>
+                <div class="p-4">
+                    <div class="flex justify-between items-start">
+                        <h3 class="font-bold text-lg">Samsung Galaxy Buds Pro</h3>
+                        <span class="text-blue-600 font-bold">3,999 ج.م</span>
+                    </div>
+                    <p class="text-gray-600 text-sm mt-1">إلغاء ضوضاء نشط، مقاومة الماء، 18 ساعة تشغيل</p>
+                    
+                    <div class="mt-4">
+                        <p class="text-gray-700 font-medium mb-2">اختر اللون:</p>
+                        <div class="color-palette">
+                            <div class="color-option active" style="background-color: #1d4ed8;" data-color="blue"></div>
+                            <div class="color-option" style="background-color: #0f172a;" data-color="dark-blue"></div>
+                        </div>
+                    </div>
+                    
+                    <button class="w-full mt-4 bg-blue-600 hover:bg-blue-700 text-white py-2 rounded-md transition">
+                        أضف إلى السلة
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Color Filter Section -->
+        <div class="mt-12 bg-white p-6 rounded-xl shadow-md">
+            <h2 class="text-xl font-bold text-gray-800 mb-4">تصفية حسب اللون</h2>
+            <div class="flex flex-wrap gap-4">
+                <button class="color-filter px-4 py-2 rounded-full flex items-center" data-color="all">
+                    <span class="w-4 h-4 rounded-full bg-gray-500 mr-2"></span>
+                    الكل
+                </button>
+                <button class="color-filter px-4 py-2 rounded-full flex items-center" data-color="silver">
+                    <span class="w-4 h-4 rounded-full bg-gray-300 mr-2"></span>
+                    فضي
+                </button>
+                <button class="color-filter px-4 py-2 rounded-full flex items-center" data-color="gold">
+                    <span class="w-4 h-4 rounded-full bg-yellow-200 mr-2"></span>
+                    ذهبي
+                </button>
+                <button class="color-filter px-4 py-2 rounded-full flex items-center" data-color="black">
+                    <span class="w-4 h-4 rounded-full bg-black mr-2"></span>
+                    أسود
+                </button>
+                <button class="color-filter px-4 py-2 rounded-full flex items-center" data-color="blue">
+                    <span class="w-4 h-4 rounded-full bg-blue-500 mr-2"></span>
+                    أزرق
+                </button>
+                <button class="color-filter px-4 py-2 rounded-full flex items-center" data-color="purple">
+                    <span class="w-4 h-4 rounded-full bg-purple-500 mr-2"></span>
+                    بنفسجي
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Color selection functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            // Handle color options click
+            const colorOptions = document.querySelectorAll('.color-option');
+            colorOptions.forEach(option => {
+                option.addEventListener('click', function() {
+                    // Remove active class from siblings
+                    const siblings = this.parentElement.querySelectorAll('.color-option');
+                    siblings.forEach(sib => sib.classList.remove('active'));
+                    
+                    // Add active class to clicked option
+                    this.classList.add('active');
+                    
+                    // Here you would typically update the product image to show the selected color
+                    // For demo purposes, we'll just log it
+                    console.log('Selected color:', this.dataset.color);
+                });
+            });
+            
+            // Color filter buttons
+            const colorFilters = document.querySelectorAll('.color-filter');
+            colorFilters.forEach(button => {
+                button.addEventListener('click', function() {
+                    const color = this.dataset.color;
+                    // Here you would filter products by color
+                    // For demo, we'll just log and highlight the button
+                    colorFilters.forEach(btn => btn.classList.remove('bg-blue-100', 'text-blue-700', 'font-bold'));
+                    
+                    if (color !== 'all') {
+                        this.classList.add('bg-blue-100', 'text-blue-700', 'font-bold');
+                    }
+                    
+                    console.log('Filtering by color:', color);
+                });
+            });
+            
+            // Model dropdown changes
+            const dropdowns = document.querySelectorAll('.model-dropdown');
+            dropdowns.forEach(dropdown => {
+                dropdown.addEventListener('change', function() {
+                    // Here you would filter products by the selected criteria
+                    console.log('Filter changed:', this.value);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+
